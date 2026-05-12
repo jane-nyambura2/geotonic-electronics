@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geotonic Electronics</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>⚡ Geotonic Electronics</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#cables">Cables</a></li> 
+            <li><a href="#pvc">pvc</a></li>
+            <li><a href="#sockets">sockets</a></li> 
+            <li><a href="#switches">switches</a></li>
+            <li><a href="#bulbs">Bulbs</a></li>
+            <li><a href="#extensions">Extensions</a></li>
+            <li><a href="#Ccu">Ccu</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="cart-icon">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Your Trusted Electronics Store</h2>
+    <p>Quality cables, sockets, extensions and more.</p>
+</section>
+
+<section id="cables" class="products">
+    <h2>Cables</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="1.5 tronic.png" alt="1.5 tronic cable">
+            <h3>1.5 single Cable roll</h3>
+            <p>Ksh 3500</p>
+            <button onclick="addToCart('1.5 single Cable', 3500)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="4.0 tronic.png" alt="4.0 tronic Cable">
+            <h3>4.0 Cable</h3>
+            <p>Ksh 9500</p>
+            <button onclick="addToCart('2.5 Cable', 5500)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="2.5 tronic.png" alt="2.5 tronic Cable">
+            <h3>2.5 Cable</h3>
+            <p>Ksh 5500</p>
+            <button onclick="addToCart('2.5 Cable', 5500)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="6.0 tronic.png" alt="6.0 tronic Cable">
+            <h3>6mm single Cable</h3>
+            <p>Ksh 1500</p>
+            <button onclick="addToCart('2.5 Cable', 5500)">Add to Cart</button>
+        </div>
+    </div> 
+
+</section>
+
+<section id="bulbs" class="products">
+    <h2>Bulbs</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="images/led.jpg" alt="LED Bulb">
+            <h3>LED Bulb 12W</h3>
+            <p>Ksh 250</p>
+            <button onclick="addToCart('LED Bulb 12W', 250)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/security.jpg" alt="Security Light">
+            <h3>Security Flood Light</h3>
+            <p>Ksh 1800</p>
+            <button onclick="addToCart('Security Flood Light', 1800)">Add to Cart</button>
+        </div>
+    </div>
+</section> id="SCOKETS" class="products">
+    <h2>SCOKETS</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="images/led.jpg" alt="LED Bulb">
+            <h3>DOUBLE</h3>
+            <p>Ksh 300</p>
+            <button onclick="addToCart('LED Bulb 12W', 250)">Add to Cart</button>
+        </div>
+    </section>
+    </section> id="SCOKETS" class="products">
+    <h2>SCOKETS</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="images/led.jpg" alt="LED Bulb">
+            <h3>single</h3>
+            <p>Ksh 200</p>
+            <button onclick="addToCart('LED Bulb 12W', 250)">Add to Cart</button>
+        </div>
+    </section>
+<section id="extensions" class="products">
+    <h2>Extensions</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="images/extension.jpg" alt="Extension Cable">
+            <h3>5-Way Extension</h3>
+            <p>Ksh 1200</p>
+            <button onclick="addToCart('5-Way Extension', 1200)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section id="breakers" class="products">
+    <h2>breakers</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="images/wire.jpg" alt="Electrical Wire">
+            <h3>double pole 63AMP</h3>
+            <p>500 </p>
+            <button onclick="addToCart('Electrical Wire 1.5mm', 150)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="order-section">
+    <h2>Place Your Order</h2>
+    <form id="order-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea placeholder="Delivery Location" required></textarea>
+        <button type="submit">Submit Order</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Geotonic Electronics | Busia, Kenya</p>
+</footer>
+
+</body>
+</html>
